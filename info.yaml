@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Decodificador 7 segmentos"      # Project title
-  author:       "César"      # Your name
+  author:       "Cesar"      # Your name
   discord:      "cesar.afln7581"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Modulo decodificador de decimal a display 7 segmentos"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
